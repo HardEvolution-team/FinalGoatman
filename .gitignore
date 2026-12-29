@@ -1,0 +1,9 @@
+build/
+.gradle/
+run/
+inspection/
+*.log
+_model_check/
+.idea/
+out/
+*.iml

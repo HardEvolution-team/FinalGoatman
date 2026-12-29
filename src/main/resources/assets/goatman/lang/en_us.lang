@@ -1,0 +1,9 @@
+itemGroup.goatman=The Final Goatman
+entity.goatman.goatman.name=The Final Goatman
+entity.goatman.ram.name=The Ram
+item.goatman.goatman_horn.name=Goatman Horn
+item.goatman.horned_cleaver.name=Horned Cleaver
+item.goatman.goatman_ward.name=Goatman Ward
+tile.goatman.ram_skull.name=Ram Skull
+item.goatman.ram_skull.name=Ram Skull
+biome.goatman.goats_land=Goats Land
