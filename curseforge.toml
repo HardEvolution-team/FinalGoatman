@@ -1,4 +1,4 @@
-project_id = 0
+project_id = 1916642
 jar = "build/libs/goatman-4.4.0.jar"
 changelog = "CHANGELOG.md"
 changelog_type = "markdown"
